@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Text Button – Demo</title>
+  <link rel="stylesheet" href="./TextButton.css">
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 2rem; display: grid; gap: 1rem; }
+    .row { display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: center; }
+    h2 { margin-top: 1.5rem; }
+    .card { border: 1px solid #eee; padding: 1rem; border-radius: 12px; }
+    .muted { color: #666; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>Text Button – Reusable Component</h1>
+  <p class="muted">Author: Carlos Esquivel</p>
+
+  <div class="card">
+    <h2>Variants</h2>
+    <div class="row">
+      <button class="btn btn--md btn--primary" data-text-button data-variant="primary">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <span class="btn__label">Primary</span>
+      </button>
+      <button class="btn btn--md btn--secondary" data-text-button data-variant="secondary">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <span class="btn__label">Secondary</span>
+      </button>
+      <button class="btn btn--md btn--danger" data-text-button data-variant="danger">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <span class="btn__label">Danger</span>
+      </button>
+      <button class="btn btn--md btn--ghost" data-text-button data-variant="ghost">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <span class="btn__label">Ghost</span>
+      </button>
+      <button class="btn btn--md btn--link" data-text-button data-variant="link">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <span class="btn__label">Link</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Sizes</h2>
+    <div class="row">
+      <button class="btn btn--sm btn--primary" data-text-button data-variant="primary" data-size="sm">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <span class="btn__label">Small</span>
+      </button>
+      <button class="btn btn--md btn--primary" data-text-button data-variant="primary" data-size="md">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <span class="btn__label">Medium</span>
+      </button>
+      <button class="btn btn--lg btn--primary" data-text-button data-variant="primary" data-size="lg">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <span class="btn__label">Large</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>States</h2>
+    <div class="row">
+      <button class="btn btn--md btn--primary btn--block" data-text-button data-variant="primary" data-size="md" data-block="true">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <span class="btn__label">Block</span>
+      </button>
+      <button class="btn btn--md btn--secondary" data-text-button data-variant="secondary" data-size="md" disabled aria-disabled="true">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <span class="btn__label">Disabled</span>
+      </button>
+      <button id="load-btn" class="btn btn--md btn--danger" data-text-button data-variant="danger" data-size="md">
+        <span class="btn__spinner" aria-hidden="true"></span>
+        <span class="btn__label">Simulate Loading</span>
+      </button>
+    </div>
+  </div>
+
+  <script type="module">
+    import { TextButton } from './TextButton.js';
+    const buttons = Array.from(document.querySelectorAll('[data-text-button]')).map(el => new TextButton(el));
+
+    const loadBtn = buttons.find(b => b.el.id === 'load-btn');
+    loadBtn.on('click', () => {
+      loadBtn.setLoading(true, 'Processing...');
+      setTimeout(() => loadBtn.setLoading(false), 1600);
+    });
+
+    window._textButtons = buttons;
+  </script>
+</body>
+</html>

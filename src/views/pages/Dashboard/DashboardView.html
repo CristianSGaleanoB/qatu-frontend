@@ -1,0 +1,70 @@
+<div class="dashboard-container">
+  <h1>Admin Dashboard</h1>
+
+  <nav style="margin-bottom: 2rem; padding: 1rem; background: #f8f9fa; border-radius: 8px;">
+    <a href="/dashboard"
+      style="margin-right: 1rem;font-weight: 600; text-decoration: none; color: #1F2937;">Dashboard</a>
+    <a href="/admin/users" style="margin-right: 1rem; font-weight: 600; text-decoration: none; color: #1F2937;">User
+      Management</a>
+  </nav>
+
+  <section class="seller-requests">
+    <h2>Pending Seller Requests</h2>
+    <div id="requests-container">
+      <!-- Requests are rendered here dynamically -->
+    </div>
+  </section>
+
+  <section class="categories-section">
+    <h2>Category Management</h2>
+
+    <div class="category-form">
+      <h3>Create / Update Category</h3>
+
+      <div class="category-messages">
+        <p id="category-error" style="display:none;color:red;"></p>
+        <p id="category-success" style="display:none;color:green;"></p>
+      </div>
+
+      <input type="hidden" id="category-id">
+
+      <div class="form-group">
+        <label for="category-name">Name</label>
+        <input type="text" id="category-name" placeholder="e.g., Electronics">
+      </div>
+
+      <div class="form-group">
+        <label for="category-slug">Slug (optional)</label>
+        <input type="text" id="category-slug" placeholder="electronics">
+      </div>
+
+      <div class="form-group">
+        <label for="category-description">Description</label>
+        <textarea id="category-description" rows="3" placeholder="Category description"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="category-icon">Icon URL (optional)</label>
+        <input type="text" id="category-icon" placeholder="https://.../icon.png">
+      </div>
+
+      <div class="form-group checkbox-group">
+        <label>
+          <input type="checkbox" id="category-active" checked>
+          Active
+        </label>
+      </div>
+
+      <button id="category-save-btn" class="btn btn-primary">Save category</button>
+      <button id="category-reset-btn" class="btn btn-secondary">Reset form</button>
+    </div>
+
+    <div class="category-list">
+      <h3>Active Categories</h3>
+      <p id="category-loading" style="display:none;">Loading categories...</p>
+      <ul id="category-list-container">
+        <!-- Categories go here -->
+      </ul>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,42 @@
+<form class="product-form">
+  <div class="form-group">
+    <label for="name">Product Name</label>
+    <input type="text" id="name" data-bind="name" data-bind-mode="two-way"
+      placeholder="e.g., Handcrafted Leather Wallet">
+  </div>
+
+  <div class="form-group">
+    <label for="description">Description</label>
+    <textarea id="description" data-bind="description" data-bind-mode="two-way" rows="5"
+      placeholder="Describe your product in detail..."></textarea>
+  </div>
+
+  <div class="form-row">
+    <div class="form-group">
+      <label for="price">Price ($)</label>
+      <input type="number" id="price" data-bind="price" data-bind-mode="two-way" step="0.01" min="0">
+    </div>
+    <div class="form-group">
+      <label for="stock">Stock Quantity</label>
+      <input type="number" id="stock" data-bind="stock" data-bind-mode="two-way" min="0">
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="category">Category</label>
+    <select id="category" data-bind="categoryId" data-bind-mode="two-way">
+      <option value="" disabled selected>Select a category</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="images">Product Images</label>
+    <input type="file" id="images" accept="image/*" multiple>
+    <div id="image-preview-container" class="image-previews"></div>
+  </div>
+
+  <button type="button" data-command="publish" data-event="click">
+    <span class="button-text">Publish Product</span>
+  </button>
+
+</form>

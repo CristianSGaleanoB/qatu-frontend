@@ -1,0 +1,25 @@
+services:
+  web:
+    build: .
+    container_name: qatu-frontend-web
+    networks:
+      - front-end
+    expose:
+      - "80"
+
+  lb:
+    image: nginx:alpine
+    container_name: qatu-frontend-lb
+    ports:
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./certs:/etc/nginx/certs:ro
+    depends_on:
+      - web
+    networks:
+      - front-end
+
+networks:
+  front-end:
+    driver: bridge

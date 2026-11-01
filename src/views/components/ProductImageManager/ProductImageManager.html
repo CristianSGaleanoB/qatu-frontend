@@ -1,0 +1,28 @@
+<div class="product-image-manager">
+  <div class="image-manager-header">
+    <h3>Product Images</h3>
+    <span class="image-count" data-bind="imageCount"></span>
+  </div>
+  
+  <div class="images-grid">
+    <!-- Existing images -->
+    <div class="existing-images-container" id="existing-images-container">
+    </div>
+    
+    <!-- New images preview -->
+    <div class="new-images-container" id="new-images-container">
+    </div>
+    
+    <!-- Add image button -->
+    <div class="add-image-btn-container">
+      <input type="file" id="image-file-input" accept="image/*" style="display: none;">
+      <button type="button" class="add-image-btn" id="add-image-btn">
+        <span class="add-icon">+</span>
+        <span>Add Image</span>
+      </button>
+    </div>
+  </div>
+  
+  <p class="image-help-text">Maximum 5 images | Max 5MB per image | JPG, PNG, GIF</p>
+  <p class="image-error" id="image-error-message"></p>
+</div>

@@ -1,0 +1,206 @@
+:root {
+    --brand-green-light: #10b981;
+    --brand-lime: #d4ff00;
+    --background-grey: #f8f9fa;
+    --card-white: #ffffff;
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+    --border-light: #e9ecef;
+}
+
+.form-wrapper {
+    background-color: var(--background-grey);
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    background: linear-gradient(90deg, var(--brand-green-light), var(--brand-lime));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+}
+
+.store-form {
+    background-color: var(--card-white);
+    width: 100%;
+    max-width: 800px;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    border-top: 4px solid;
+    border-image-slice: 1;
+    border-image-source: linear-gradient(90deg, var(--brand-green-light), var(--brand-lime));
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.label-with-icon {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--brand-green-light);
+    margin-bottom: 0.5rem;
+}
+
+.label-icon {
+    width: 18px;
+    height: 18px;
+}
+
+.store-form input[type="text"],
+.store-form textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    font-size: 1rem;
+    color: var(--text-primary);
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.store-form input[type="text"]:focus,
+.store-form textarea:focus {
+    outline: none;
+    border-color: var(--brand-green-light);
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+.file-uploads-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.dropzone {
+    border: 2px dashed var(--border-light);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 180px;
+    height: auto;
+    transition: border-color 0.3s;
+}
+
+.dropzone:hover {
+    border-color: var(--brand-green-light);
+}
+
+.dropzone-button {
+    background-color: var(--brand-green-light);
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    transition: transform 0.2s;
+}
+
+.dropzone-button:hover {
+    transform: scale(1.05);
+}
+
+.dropzone-text {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.store-form input[type="file"] {
+    display: none;
+}
+
+#logo-preview-container,
+#banner-preview-container {
+    width: 100%;
+}
+
+/* Image Preview Styles matching ProductFormView */
+.image-preview {
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
+    /* 1:1 Aspect Ratio */
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-top: 1rem;
+}
+
+.image-preview img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.remove-image-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background-color: rgba(220, 38, 38, 0.8);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    opacity: 0;
+}
+
+.image-preview:hover .remove-image-btn {
+    opacity: 1;
+}
+
+.remove-image-btn:hover {
+    background-color: #DC2626;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    background-color: var(--brand-lime);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(212, 255, 0, 0.4);
+}
+
+.submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}

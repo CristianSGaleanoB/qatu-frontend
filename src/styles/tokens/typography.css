@@ -1,0 +1,90 @@
+/* Typography Tokens - Qatu Marketplace Design System */
+
+/* Font Families */
+--font-family-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+--font-family-mono: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Menlo', monospace;
+
+/* Font Sizes - Fluid Typography */
+--font-size-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);     /* 12px - 14px */
+--font-size-sm: clamp(0.875rem, 0.8rem + 0.375vw, 1rem);       /* 14px - 16px */
+--font-size-base: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);       /* 16px - 18px */
+--font-size-lg: clamp(1.125rem, 1rem + 0.625vw, 1.25rem);      /* 18px - 20px */
+--font-size-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);       /* 20px - 24px */
+--font-size-2xl: clamp(1.5rem, 1.3rem + 1vw, 2rem);            /* 24px - 32px */
+--font-size-3xl: clamp(1.875rem, 1.5rem + 1.875vw, 2.5rem);   /* 30px - 40px */
+--font-size-4xl: clamp(2.25rem, 1.8rem + 2.25vw, 3rem);        /* 36px - 48px */
+
+/* Line Heights */
+--line-height-tight: 1.25;
+--line-height-snug: 1.375;
+--line-height-normal: 1.5;
+--line-height-relaxed: 1.625;
+--line-height-loose: 2;
+
+/* Letter Spacing */
+--letter-spacing-tight: -0.025em;
+--letter-spacing-normal: 0;
+--letter-spacing-wide: 0.025em;
+--letter-spacing-wider: 0.05em;
+--letter-spacing-widest: 0.1em;
+
+/* Font Weights */
+--font-weight-light: 300;
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+--font-weight-extrabold: 800;
+
+/* Typography Scale */
+:root {
+  --font-family-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', 'Monaco', 'Menlo', monospace;
+
+  /* Font Sizes - Fluid Typography */
+  --font-size-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);     /* 12px - 14px */
+  --font-size-sm: clamp(0.875rem, 0.8rem + 0.375vw, 1rem);       /* 14px - 16px */
+  --font-size-base: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);       /* 16px - 18px */
+  --font-size-lg: clamp(1.125rem, 1rem + 0.625vw, 1.25rem);      /* 18px - 20px */
+  --font-size-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);       /* 20px - 24px */
+  --font-size-2xl: clamp(1.5rem, 1.3rem + 1vw, 2rem);            /* 24px - 32px */
+  --font-size-3xl: clamp(1.875rem, 1.5rem + 1.875vw, 2.5rem);   /* 30px - 40px */
+  --font-size-4xl: clamp(2.25rem, 1.8rem + 2.25vw, 3rem);        /* 36px - 48px */
+
+  /* Line Heights */
+  --line-height-tight: 1.25;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.625;
+  --line-height-loose: 2;
+
+  /* Letter Spacing */
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.025em;
+  --letter-spacing-wider: 0.05em;
+  --letter-spacing-widest: 0.1em;
+
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Typography Components */
+  --text-xs: var(--font-size-xs) / var(--line-height-normal) var(--font-family-sans);
+  --text-sm: var(--font-size-sm) / var(--line-height-normal) var(--font-family-sans);
+  --text-base: var(--font-size-base) / var(--line-height-normal) var(--font-family-sans);
+  --text-lg: var(--font-size-lg) / var(--line-height-normal) var(--font-family-sans);
+  --text-xl: var(--font-size-xl) / var(--line-height-tight) var(--font-family-sans);
+  --text-2xl: var(--font-size-2xl) / var(--line-height-tight) var(--font-family-sans);
+  --text-3xl: var(--font-size-3xl) / var(--line-height-tight) var(--font-family-sans);
+  --text-4xl: var(--font-size-4xl) / var(--line-height-tight) var(--font-family-sans);
+
+  /* Display Typography */
+  --display-xs: var(--font-size-2xl) / var(--line-height-tight) var(--font-family-sans);
+  --display-sm: var(--font-size-3xl) / var(--line-height-tight) var(--font-family-sans);
+  --display-md: var(--font-size-4xl) / var(--line-height-tight) var(--font-family-sans);
+}

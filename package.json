@@ -1,0 +1,35 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "Qatu marketplace frontend.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config=jest.config.js --runInBand"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@gitlab.com:jala-university1/cohort-3/ES.CSSA-366.GA.T2.26.M3/SB/falco/frontend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://gitlab.com/jala-university1/cohort-3/ES.CSSA-366.GA.T2.26.M3/SB/falco/frontend/issues"
+  },
+  "homepage": "https://gitlab.com/jala-university1/cohort-3/ES.CSSA-366.GA.T2.26.M3/SB/falco/frontend#readme",
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "jest-environment-jsdom": "^30.2.0",
+    "vite": "^7.1.10"
+  },
+  "dependencies": {
+    "firebase": "^12.4.0",
+    "mqtt": "^5.14.1"
+  }
+}

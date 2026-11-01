@@ -1,0 +1,315 @@
+/**
+ * Admin User Management - Custom Styles
+ * Additional styles for toast animations and responsive design
+ */
+
+/* ============================================================================
+   TOAST ANIMATIONS
+   ============================================================================ */
+
+.toast-notification {
+    transition: all 0.3s ease-in-out;
+}
+
+.toast-notification.show {
+    opacity: 1 !important;
+    transform: translateX(0) !important;
+}
+
+/* ============================================================================
+   MODAL ENHANCEMENTS
+   ============================================================================ */
+
+dialog {
+    padding: 0;
+    border: none;
+    max-width: 90vw;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+}
+
+dialog[open] {
+    animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ============================================================================
+   TABLE RESPONSIVE ENHANCEMENTS
+   ============================================================================ */
+
+/* Ensure table scrolls horizontally on mobile */
+@media (max-width: 768px) {
+    .overflow-x-auto {
+        -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+        min-width: 900px;
+    }
+}
+
+/* ============================================================================
+   LOADING SPINNER
+   ============================================================================ */
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+/* ============================================================================
+   BUTTON HOVER EFFECTS
+   ============================================================================ */
+
+button {
+    transition: all 0.15s ease-in-out;
+}
+
+button:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ============================================================================
+   BADGE STYLES
+   ============================================================================ */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.25rem;
+    border-radius: 9999px;
+    white-space: nowrap;
+}
+
+/* ============================================================================
+   FOCUS STYLES
+   ============================================================================ */
+
+input:focus,
+select:focus,
+button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* ============================================================================
+   CUSTOM SCROLLBAR
+   ============================================================================ */
+
+.overflow-x-auto::-webkit-scrollbar {
+    height: 8px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* ============================================================================
+   MOBILE CARD LAYOUT (Alternative to table on very small screens)
+   ============================================================================ */
+
+@media (max-width: 640px) {
+    /* You can optionally convert table to cards on very small screens */
+    /* Uncomment below if you want card layout instead of horizontal scroll */
+
+    /*
+    .table-container table,
+    .table-container thead,
+    .table-container tbody,
+    .table-container th,
+    .table-container td,
+    .table-container tr {
+        display: block;
+    }
+    
+    .table-container thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+    
+    .table-container tr {
+        margin-bottom: 1rem;
+        border: 1px solid #e5e7eb;
+        border-radius: 0.5rem;
+        padding: 1rem;
+        background: white;
+    }
+    
+    .table-container td {
+        border: none;
+        position: relative;
+        padding-left: 50%;
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+    }
+    
+    .table-container td:before {
+        position: absolute;
+        top: 0.5rem;
+        left: 1rem;
+        width: 45%;
+        padding-right: 0.625rem;
+        white-space: nowrap;
+        font-weight: 600;
+        content: attr(data-label);
+    }
+    */
+}
+
+/* ============================================================================
+   UTILITY CLASSES
+   ============================================================================ */
+
+.shadow-soft {
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.transition-all {
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+}
+
+/* ============================================================================
+   SKELETON LOADING (Optional enhancement)
+   ============================================================================ */
+
+.skeleton {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s ease-in-out infinite;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* ============================================================================
+   IMAGE LOADING
+   ============================================================================ */
+
+img {
+    background-color: #f3f4f6;
+}
+
+img.loading {
+    filter: blur(5px);
+    transition: filter 0.3s;
+}
+
+img.loaded {
+    filter: blur(0);
+}
+
+/* ============================================================================
+   PRINT STYLES
+   ============================================================================ */
+
+@media print {
+
+    header,
+    .filter-section,
+    .actions-column,
+    .pagination {
+        display: none !important;
+    }
+
+    table {
+        border-collapse: collapse;
+    }
+
+    th,
+    td {
+        border: 1px solid #ddd;
+        padding: 8px;
+    }
+}
+
+/* ============================================================================
+   DARK MODE SUPPORT (Optional - comment out if not needed)
+   ============================================================================ */
+
+/*
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #1f2937;
+        color: #f9fafb;
+    }
+    
+    .bg-white {
+        background-color: #374151 !important;
+    }
+    
+    .bg-gray-50 {
+        background-color: #1f2937 !important;
+    }
+    
+    .text-gray-900 {
+        color: #f9fafb !important;
+    }
+    
+    .text-gray-700 {
+        color: #d1d5db !important;
+    }
+    
+    .text-gray-600 {
+        color: #9ca3af !important;
+    }
+    
+    .border-gray-200 {
+        border-color: #4b5563 !important;
+    }
+    
+    input,
+    select {
+        background-color: #374151 !important;
+        color: #f9fafb !important;
+        border-color: #4b5563 !important;
+    }
+}
+*/

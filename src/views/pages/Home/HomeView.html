@@ -1,0 +1,137 @@
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="hero-background">
+        <img src="/assets/images/banner.png" alt="Qatu Marketplace" class="hero-image" loading="lazy">
+        <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+        <div class="container">
+            <div class="hero-text">
+                <h1 class="hero-title">Descubre productos únicos cerca de ti</h1>
+                <p class="hero-subtitle">Compra directamente con vendedores locales de forma segura y fácil</p>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">10K+</span>
+                    <span class="stat-label">Productos</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Vendedores</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Soporte</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Search Section (Bajo el banner) -->
+<section class="search-section">
+    <div class="container">
+        <!-- Enhanced Search -->
+        <div id="search-view-container" class="section-search"></div>
+    </div>
+</section>
+
+<!-- Main Content -->
+<main id="home-container" class="main-content">
+    <div class="container">
+        <!-- Category Pills -->
+        <div class="categories-section">
+            <div class="categories-scroll">
+                <button class="category-pill active">Todos</button>
+                <button class="category-pill">Electrónica</button>
+                <button class="category-pill">Ropa</button>
+                <button class="category-pill">Hogar</button>
+                <button class="category-pill">Deportes</button>
+                <button class="category-pill">Libros</button>
+                <button class="category-pill">Juegos</button>
+                <button class="category-pill">Más</button>
+            </div>
+        </div>
+
+        <!-- Section Header -->
+        <div class="section-header">
+            <h2 class="section-title">Productos Destacados</h2>
+            <p class="section-subtitle">Descubre los productos más populares de nuestra comunidad</p>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-list-container" class="product-grid">
+            <!-- Products will be dynamically loaded here -->
+        </div>
+
+        <!-- Loading State -->
+        <div id="loading-indicator" class="loading-state hidden" style="display: none;">
+            <div class="loading-content">
+                <div class="loading-spinner"></div>
+                <p class="loading-text">Cargando productos...</p>
+            </div>
+        </div>
+
+        <!-- No Results State -->
+        <div id="no-results" class="empty-state hidden">
+            <div class="empty-content">
+                <div class="empty-icon">🔍</div>
+                <h3 class="empty-title">No encontramos resultados</h3>
+                <p class="empty-description">
+                    No se encontraron productos que coincidan con tu búsqueda.
+                    Intenta con otros términos o categorías.
+                </p>
+                <button class="btn btn--primary">Limpiar filtros</button>
+            </div>
+        </div>
+
+        <!-- Load More Button -->
+        <div class="load-more-section">
+            <button class="btn btn--outline btn--lg load-more-btn">
+                Cargar más productos
+            </button>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="app-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3 class="footer-title">Qatu Marketplace</h3>
+                <p class="footer-description">Conectando compradores con vendedores locales</p>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4 class="footer-heading">Comprar</h4>
+                    <a href="/categories" class="footer-link">Categorías</a>
+                    <a href="/deals" class="footer-link">Ofertas</a>
+                    <a href="/new" class="footer-link">Nuevos productos</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Vender</h4>
+                    <a href="/sell" class="footer-link">Cómo vender</a>
+                    <a href="/pricing" class="footer-link">Precios</a>
+                    <a href="/success" class="footer-link">Casos de éxito</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Ayuda</h4>
+                    <a href="/help" class="footer-link">Centro de ayuda</a>
+                    <a href="/contact" class="footer-link">Contacto</a>
+                    <a href="/terms" class="footer-link">Términos y condiciones</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="footer-copyright">© 2024 Qatu Marketplace. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</footer>

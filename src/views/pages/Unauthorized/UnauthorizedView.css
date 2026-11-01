@@ -1,0 +1,30 @@
+.unauthorized-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: var(--background-white);
+}
+
+.unauthorized-box {
+    text-align: center;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    background-color: var(--error-bg);
+    border: 1px solid var(--error-border);
+    max-width: 500px;
+    width: 90%;
+}
+
+.unauthorized-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--error-text);
+    margin-bottom: 1rem;
+}
+
+.unauthorized-text {
+    font-size: 1.125rem;
+    color: var(--primary-text);
+    margin-bottom: 2rem;
+}

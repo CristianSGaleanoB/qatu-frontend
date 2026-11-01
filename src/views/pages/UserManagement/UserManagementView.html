@@ -1,0 +1,131 @@
+<div class="user-management-page">
+    <div class="page-header">
+        <h1>User Management</h1>
+        <p class="page-subtitle">Manage all users, roles, and account statuses</p>
+    </div>
+
+    <!-- Filters Section -->
+    <div class="filters-section">
+        <div class="filter-group">
+            <label for="search-input">Search</label>
+            <input type="text" id="search-input" placeholder="Search by name or email..." class="search-input">
+        </div>
+
+        <div class="filter-group">
+            <label for="role-filter">Filter by Role</label>
+            <select id="role-filter" class="filter-select">
+                <option value="">All Roles</option>
+                <option value="admin">Administrator</option>
+                <option value="seller">Seller</option>
+                <option value="buyer">Buyer</option>
+            </select>
+        </div>
+
+        <div class="filter-group checkbox-group">
+            <label>
+                <input type="checkbox" id="active-filter" checked>
+                <span>Active users only</span>
+            </label>
+        </div>
+    </div>
+
+    <!-- Messages -->
+    <div id="user-messages">
+        <p id="user-loading" class="loading-message" style="display:none;">Loading users...</p>
+        <p id="user-error" class="error-message" style="display:none;"></p>
+        <p id="user-success" class="success-message" style="display:none;"></p>
+    </div>
+
+    <!-- Users Table/List -->
+    <div id="users-container">
+        <!-- Table will be rendered here -->
+    </div>
+
+    <!-- Pagination -->
+    <div id="pagination-container" class="pagination-section" style="display:none;">
+        <div class="pagination-info">
+            Showing <span id="showing-from">0</span> to <span id="showing-to">0</span> of <span
+                id="total-users">0</span> users
+        </div>
+        <div id="pagination-buttons" class="pagination-buttons">
+            <!-- Buttons will be rendered here -->
+        </div>
+    </div>
+
+    <!-- View User Modal -->
+    <div id="view-user-modal" class="modal" style="display:none;">
+        <div class="modal-overlay" data-close-modal="view-user"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>User Details</h2>
+                <button type="button" class="modal-close" data-close-modal="view-user">&times;</button>
+            </div>
+            <div id="view-user-content" class="modal-body">
+                <!-- User details will be rendered here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit User Modal -->
+    <div id="edit-user-modal" class="modal" style="display:none;">
+        <div class="modal-overlay" data-close-modal="edit-user"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Edit User</h2>
+                <button type="button" class="modal-close" data-close-modal="edit-user">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="edit-user-form">
+                    <div class="form-group">
+                        <label for="edit-fullName">Full Name</label>
+                        <input type="text" id="edit-fullName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="edit-email">Email</label>
+                        <input type="email" id="edit-email" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="edit-role">Role</label>
+                            <select id="edit-role" required>
+                                <option value="buyer">Buyer</option>
+                                <option value="seller">Seller</option>
+                                <option value="admin">Administrator</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-phone">Phone</label>
+                            <input type="tel" id="edit-phone">
+                        </div>
+                    </div>
+
+                    <div class="button-group">
+                        <button type="button" class="btn btn-secondary" data-close-modal="edit-user">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save Changes</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirm Modal -->
+    <div id="confirm-modal" class="modal" style="display:none;">
+        <div class="modal-overlay" data-close-modal="confirm"></div>
+        <div class="modal-content modal-small">
+            <div class="modal-header">
+                <h2 id="confirm-title">Confirm Action</h2>
+                <button type="button" class="modal-close" data-close-modal="confirm">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p id="confirm-message"></p>
+                <div class="button-group">
+                    <button type="button" class="btn btn-secondary" data-close-modal="confirm">Cancel</button>
+                    <button type="button" id="confirm-action-btn" class="btn btn-danger">Confirm</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>

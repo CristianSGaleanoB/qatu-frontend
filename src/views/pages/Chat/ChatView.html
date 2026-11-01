@@ -1,0 +1,141 @@
+<div class="chat-container">
+    <!-- Header del chat -->
+    <div class="chat-header">
+        <div class="header-left">
+            <button class="back-btn" onclick="window.router.navigate('/')">
+                ← Back
+            </button>
+            <h2>Messages</h2>
+        </div>
+        <div class="header-right">
+            <button class="new-chat-btn" onclick="window.chatView.startNewChat()">
+                + New Chat
+            </button>
+            <div class="notification-badge" id="notification-badge" style="display: none;">
+                <span id="unread-count">0</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="chat-content">
+        <!-- Lista de conversaciones -->
+        <div class="conversations-list" id="conversations-list">
+            <div class="loading-spinner" id="conversations-loading">
+                Loading conversations...
+            </div>
+            <div class="empty-state" id="empty-conversations" style="display: none;">
+                <div class="empty-icon">💬</div>
+                <h3>No conversations yet</h3>
+                <p>Start a conversation about a product</p>
+                <button class="primary-btn" onclick="window.router.navigate('/')">
+                    Browse Products
+                </button>
+            </div>
+        </div>
+
+        <!-- Vista de conversación individual -->
+        <div class="conversation-view" id="conversation-view" style="display: none;">
+            <!-- Header de la conversación -->
+            <div class="conversation-header">
+                <button class="back-btn" onclick="window.chatView.showConversationsList()">
+                    ←
+                </button>
+                <div class="conversation-info">
+                    <div class="seller-avatar" id="seller-avatar">
+                        <img id="seller-avatar-img" src="https://via.placeholder.com/40" alt="Seller">
+                    </div>
+                    <div class="conversation-details">
+                        <h3 id="seller-name">Seller Name</h3>
+                        <p id="product-name">Product Name</p>
+                    </div>
+                </div>
+                <div class="conversation-actions">
+                    <button class="view-product-btn" id="view-product-btn" title="View Product">
+                        🛍️
+                    </button>
+                </div>
+            </div>
+
+            <!-- Área de mensajes -->
+            <div class="messages-container" id="messages-container">
+                <div class="loading-spinner" id="messages-loading">
+                    Loading messages...
+                </div>
+                <div class="empty-messages" id="empty-messages" style="display: none;">
+                    <p>No messages yet. Start the conversation!</p>
+                </div>
+                <div class="messages-list" id="messages-list"></div>
+            </div>
+
+            <!-- Formulario de envío de mensajes -->
+            <div class="message-form-container">
+                <form class="message-form" id="message-form">
+                    <div class="message-input-wrapper">
+                        <input
+                            type="text"
+                            id="message-input"
+                            class="message-input"
+                            placeholder="Type your message..."
+                            maxlength="500"
+                            autocomplete="off"
+                        >
+                        <button type="button" class="emoji-btn" id="emoji-btn" title="Add emoji">
+                            😊
+                        </button>
+                        <button type="submit" class="send-btn" id="send-btn" title="Send message">
+                            <span class="send-icon">➤</span>
+                        </button>
+                    </div>
+                    <div class="message-info">
+                        <span class="char-count" id="char-count">0/500</span>
+                        <span class="status" id="message-status"></span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Emoji picker (opcional) -->
+<div class="emoji-picker" id="emoji-picker" style="display: none;">
+    <div class="emoji-picker-content">
+        <div class="emoji-categories">
+            <button class="emoji-category active" data-category="smileys">😀</button>
+            <button class="emoji-category" data-category="people">👋</button>
+            <button class="emoji-category" data-category="objects">🎁</button>
+            <button class="emoji-category" data-category="symbols">❤️</button>
+        </div>
+        <div class="emoji-grid" id="emoji-grid">
+            <!-- Emojis se cargarán dinámicamente -->
+        </div>
+    </div>
+</div>
+
+<!-- Modal para iniciar nueva conversación -->
+<div class="modal-overlay" id="new-chat-modal" style="display: none;">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3>Start New Conversation</h3>
+            <button class="close-btn" onclick="window.chatView.closeNewChatModal()">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="product-search">
+                <input
+                    type="text"
+                    id="product-search-input"
+                    placeholder="Search for a product..."
+                    autocomplete="off"
+                >
+                <div class="search-results" id="search-results">
+                    <div class="search-loading" id="search-loading" style="display: none;">
+                        Searching products...
+                    </div>
+                    <div class="search-empty" id="search-empty" style="display: none;">
+                        No products found
+                    </div>
+                    <div class="product-list" id="product-list"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

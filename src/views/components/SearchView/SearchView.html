@@ -1,0 +1,133 @@
+<div class="search-container">
+    <div class="search-wrapper">
+        <!-- Search Input -->
+        <div class="search-input-group">
+            <div class="search-input-wrapper">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke-width="2">
+                    <circle cx="9" cy="9" r="7"/>
+                    <path d="M14 14l4 4"/>
+                </svg>
+                <input
+                    type="search"
+                    id="search-input"
+                    class="search-input"
+                    placeholder="Buscar productos, categorías o vendedores..."
+                    autocomplete="off"
+                    aria-label="Buscar productos"
+                >
+                <button type="button" class="search-clear-btn hidden" aria-label="Limpiar búsqueda">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                        <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854z"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Search Button -->
+            <button type="submit" class="search-submit-btn btn btn--primary">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="9" r="7"/>
+                    <path d="M14 14l4 4"/>
+                </svg>
+                Buscar
+            </button>
+        </div>
+
+        <!-- Search Suggestions Dropdown -->
+        <div id="search-suggestions" class="search-suggestions hidden">
+            <div class="suggestions-content">
+                <!-- Search History Section -->
+                <div class="suggestion-section" id="search-history-section">
+                    <div class="suggestion-header">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8.5 2.5a.5.5 0 0 0-1 0v5.793L5.854 5.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 8.293V2.5z"/>
+                            <path d="M14 14a2 2 0 1 0-4 0v1a2 2 0 1 0 4 0v-1zm-3 0a1 1 0 1 1 2 0v1a1 1 0 1 1-2 0v-1z"/>
+                        </svg>
+                        <span>Búsquedas recientes</span>
+                        <button type="button" class="clear-history-btn" id="clear-history">Limpiar</button>
+                    </div>
+                    <div class="suggestion-list" id="search-history-list">
+                        <!-- Search history items will be added here -->
+                    </div>
+                </div>
+
+                <!-- Trending Searches Section -->
+                <div class="suggestion-section">
+                    <div class="suggestion-header">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M8.5 2.5a.5.5 0 0 0-1 0v5.793L5.854 5.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 8.293V2.5z"/>
+                            <path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-7 7 7 7 0 0 0 7 7 7 7 0 0 0 7-7 7 7 0 0 0-7-7z"/>
+                        </svg>
+                        <span>Búsquedas populares</span>
+                    </div>
+                    <div class="trending-tags" id="trending-tags">
+                        <span class="trending-tag">iPhone</span>
+                        <span class="trending-tag">Laptop gaming</span>
+                        <span class="trending-tag">Zapatillas Nike</span>
+                        <span class="trending-tag">Libros</span>
+                        <span class="trending-tag">Ropa vintage</span>
+                        <span class="trending-tag">Electrodomésticos</span>
+                    </div>
+                </div>
+
+                <!-- Category Suggestions -->
+                <div class="suggestion-section">
+                    <div class="suggestion-header">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v3A1.5 1.5 0 0 1 5.5 7h-3A1.5 1.5 0 0 1 1 5.5v-3zM2.5 2a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3zm6.5.5A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5v3A1.5 1.5 0 0 1 13.5 7h-3A1.5 1.5 0 0 1 9 5.5v-3zm1.5-.5a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3zM1 10.5A1.5 1.5 0 0 1 2.5 9h3A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15h-3A1.5 1.5 0 0 1 1 13.5v-3zm1.5-.5a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3zm6.5.5A1.5 1.5 0 0 1 10.5 9h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 13.5v-3zm1.5-.5a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3z"/>
+                        </svg>
+                        <span>Categorías</span>
+                    </div>
+                    <div class="suggestion-list" id="category-suggestions">
+                        <div class="suggestion-item" data-category="electronics">
+                            <div class="suggestion-icon">📱</div>
+                            <div class="suggestion-content">
+                                <div class="suggestion-title">Electrónica</div>
+                                <div class="suggestion-subtitle">2,341 productos</div>
+                            </div>
+                        </div>
+                        <div class="suggestion-item" data-category="clothing">
+                            <div class="suggestion-icon">👕</div>
+                            <div class="suggestion-content">
+                                <div class="suggestion-title">Ropa y Accesorios</div>
+                                <div class="suggestion-subtitle">1,892 productos</div>
+                            </div>
+                        </div>
+                        <div class="suggestion-item" data-category="home">
+                            <div class="suggestion-icon">🏠</div>
+                            <div class="suggestion-content">
+                                <div class="suggestion-title">Hogar y Jardín</div>
+                                <div class="suggestion-subtitle">1,234 productos</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Filters -->
+    <div class="search-filters">
+        <div class="filters-scroll">
+            <button class="filter-chip active" data-filter="all">
+                <span>Todos</span>
+            </button>
+            <button class="filter-chip" data-filter="new">
+                <span>Nuevos</span>
+                <span class="filter-badge">24</span>
+            </button>
+            <button class="filter-chip" data-filter="nearby">
+                <span>Cerca de mí</span>
+            </button>
+            <button class="filter-chip" data-filter="price-low">
+                <span>Precio: Bajo a Alto</span>
+            </button>
+            <button class="filter-chip" data-filter="price-high">
+                <span>Precio: Alto a Bajo</span>
+            </button>
+            <button class="filter-chip" data-filter="verified">
+                <span>Vendedores Verificados</span>
+                <span class="filter-badge premium">✓</span>
+            </button>
+        </div>
+    </div>
+</div>

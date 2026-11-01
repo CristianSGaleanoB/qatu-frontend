@@ -1,0 +1,93 @@
+/* Color Tokens - Qatu Marketplace Design System */
+:root {
+  /* Primary Colors */
+  --color-primary-50: #f0fdf4;
+  --color-primary-100: #dcfce7;
+  --color-primary-200: #bbf7d0;
+  --color-primary-300: #86efac;
+  --color-primary-400: #4ade80;
+  --color-primary-500: #22c55e; /* Success/Mint */
+  --color-primary-600: #16a34a;
+  --color-primary-700: #15803d;
+  --color-primary-800: #166534;
+  --color-primary-900: #14532d;
+
+  /* Brand Colors */
+  --color-brand-lime: #D4FF00;
+  --color-brand-lime-light: #e6ff33;
+  --color-brand-lime-dark: #b9e600;
+  --color-brand-green: #10B981;
+  --color-brand-green-light: #34d399;
+  --color-brand-green-dark: #059669;
+
+  /* Neutral Colors */
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #f9fafb;
+  --color-neutral-100: #f3f4f6;
+  --color-neutral-200: #e5e7eb;
+  --color-neutral-300: #d1d5db;
+  --color-neutral-400: #9ca3af;
+  --color-neutral-500: #6b7280;
+  --color-neutral-600: #4b5563;
+  --color-neutral-700: #374151;
+  --color-neutral-800: #1f2937;
+  --color-neutral-900: #111827;
+
+  /* Semantic Colors */
+  --color-surface-primary: var(--color-neutral-0);
+  --color-surface-secondary: var(--color-neutral-50);
+  --color-surface-tertiary: var(--color-neutral-100);
+
+  /* Text Colors */
+  --color-text-primary: var(--color-neutral-900);
+  --color-text-secondary: var(--color-neutral-600);
+  --color-text-tertiary: var(--color-neutral-500);
+  --color-text-inverse: var(--color-neutral-0);
+  --color-text-on-brand: var(--color-neutral-900);
+
+  /* Border Colors */
+  --color-border-light: var(--color-neutral-200);
+  --color-border-medium: var(--color-neutral-300);
+  --color-border-strong: var(--color-neutral-400);
+
+  /* Status Colors */
+  --color-success-bg: var(--color-primary-50);
+  --color-success-border: var(--color-primary-400);
+  --color-success-text: var(--color-primary-700);
+
+  --color-error-bg: #fef2f2;
+  --color-error-border: #fca5a5;
+  --color-error-text: #991b1b;
+
+  --color-warning-bg: #fffbeb;
+  --color-warning-border: #fde047;
+  --color-warning-text: #92400e;
+
+  --color-info-bg: #eff6ff;
+  --color-info-border: #93c5fd;
+  --color-info-text: #1e40af;
+
+  /* Shadow Colors */
+  --color-shadow-light: rgba(0, 0, 0, 0.05);
+  --color-shadow-medium: rgba(0, 0, 0, 0.1);
+  --color-shadow-strong: rgba(0, 0, 0, 0.15);
+
+  /* Interactive States */
+  --color-hover-overlay: rgba(0, 0, 0, 0.04);
+  --color-focus-ring: var(--color-brand-lime);
+  --color-active-overlay: rgba(0, 0, 0, 0.08);
+
+  /* Legacy Variables (for backward compatibility) */
+  --primary-text: var(--color-text-primary);
+  --primary-accent: var(--color-brand-lime);
+  --secondary-accent: var(--color-brand-green);
+  --border-light: var(--color-border-light);
+  --background-white: var(--color-surface-primary);
+  --shadow-light: var(--color-shadow-light);
+  --error-bg: var(--color-error-bg);
+  --error-text: var(--color-error-text);
+  --error-border: var(--color-error-border);
+  --success-bg: var(--color-success-bg);
+  --success-text: var(--color-success-text);
+  --success-border: var(--color-success-border);
+}

@@ -1,0 +1,34 @@
+/* Shadow Tokens - Qatu Marketplace Design System */
+
+:root {
+  /* Elevation Shadows */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+  /* Colored Shadows */
+  --shadow-brand-light: 0 4px 14px 0 rgba(212, 255, 0, 0.15);
+  --shadow-brand-medium: 0 8px 25px 0 rgba(212, 255, 0, 0.25);
+  --shadow-success-light: 0 4px 14px 0 rgba(34, 197, 94, 0.15);
+  --shadow-error-light: 0 4px 14px 0 rgba(239, 68, 68, 0.15);
+
+  /* Interactive Shadows */
+  --shadow-button-rest: var(--shadow-sm);
+  --shadow-button-hover: var(--shadow-md);
+  --shadow-button-active: var(--shadow-xs);
+  --shadow-card-rest: var(--shadow-sm);
+  --shadow-card-hover: var(--shadow-lg);
+  --shadow-modal: var(--shadow-2xl);
+
+  /* Inner Shadows */
+  --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+  --shadow-inner-lg: inset 0 4px 8px 0 rgba(0, 0, 0, 0.1);
+
+  /* Outline Shadows (for focus states) */
+  --shadow-outline: 0 0 0 3px rgba(212, 255, 0, 0.3);
+  --shadow-outline-success: 0 0 0 3px rgba(34, 197, 94, 0.3);
+  --shadow-outline-error: 0 0 0 3px rgba(239, 68, 68, 0.3);
+}

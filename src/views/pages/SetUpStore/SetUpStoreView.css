@@ -1,0 +1,31 @@
+.setup-store-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.setup-store-container h2 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    font-size: 2.25rem;
+    color: var(--color-text);
+    font-weight: 700;
+}
+
+.success-message {
+    background-color: #ECFDF5;
+    color: var(--color-success);
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    margin-bottom: 1.5rem;
+    border: 1px solid var(--color-success);
+}
+
+.error-message {
+    background-color: #FEF2F2;
+    color: var(--color-danger);
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    margin-bottom: 1.5rem;
+    border: 1px solid var(--color-danger);
+}

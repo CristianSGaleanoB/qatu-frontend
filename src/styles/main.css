@@ -1,0 +1,21 @@
+/* ===================================
+   Qatu Marketplace Design System
+   Main Stylesheet
+   =================================== */
+
+/* Import Design System Tokens */
+@import './tokens/colors.css';
+@import './tokens/typography.css';
+@import './tokens/spacing.css';
+@import './tokens/shadows.css';
+@import './tokens/animations.css';
+
+/* Import Base Styles */
+@import './base/reset.css';
+@import './base/typography-base.css';
+@import './base/layout-grid.css';
+
+/* Import Component Styles */
+@import './components/buttons.css';
+
+/* Global styles for Qatu Marketplace */

@@ -1,0 +1,98 @@
+<div class="form-wrapper">
+  <h2 class="form-title">Set Up Your Store</h2>
+  <form class="store-form">
+    <div class="form-group">
+      <label for="name" class="label-with-icon">
+        <svg class="label-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M4.472 20h15.056a2.5 2.5 0 0 0 2.472-2.224L24 6h-6V4.5a2.5 2.5 0 0 0-2.5-2.5h-7A2.5 2.5 0 0 0 6 4.5V6H0l1.972 11.776A2.5 2.5 0 0 0 4.472 20ZM8 4.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 .5.5V6H8V4.5ZM2.11 8h19.78l-1.64 9.824A.5.5 0 0 1 19.528 18H4.472a.5.5 0 0 1-.494-.676L2.11 8Z">
+          </path>
+        </svg>
+        <span>Store Name</span>
+      </label>
+      <input type="text" id="name" data-bind="name" data-bind-mode="two-way" placeholder="e.g., The Artisan Corner">
+    </div>
+
+    <div class="form-group">
+      <label for="description" class="label-with-icon">
+        <svg class="label-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M21.75 2.25H2.25a.75.75 0 0 0-.75.75v18a.75.75 0 0 0 .75.75h19.5a.75.75 0 0 0 .75-.75V3a.75.75 0 0 0-.75-.75ZM3.75 15.75h16.5V20H3.75v-4.25Zm0-6h16.5v4.5H3.75v-4.5Zm0-6h16.5v4.5H3.75V3.75Z">
+          </path>
+        </svg>
+        <span>Description</span>
+      </label>
+      <textarea id="description" data-bind="description" data-bind-mode="two-way" rows="4"
+        placeholder="Tell us about your store and what makes it special..."></textarea>
+    </div>
+
+    <div class="file-uploads-grid">
+      <div class="form-group">
+        <label for="logo" class="label-with-icon">
+          <svg class="label-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M19.5 3h-15A2.5 2.5 0 0 0 2 5.5v13A2.5 2.5 0 0 0 4.5 21h15a2.5 2.5 0 0 0 2.5-2.5v-13A2.5 2.5 0 0 0 19.5 3ZM4.5 5h15a.5.5 0 0 1 .5.5v13a.5.5 0 0 1-.5.5h-15a.5.5 0 0 1-.5-.5v-13A.5.5 0 0 1 4.5 5ZM16 8.5a.5.5 0 0 1-.5.5h-7a.5.5 0 0 1 0-1h7a.5.5 0 0 1 .5.5Zm-2 4a.5.5 0 0 1-.5.5h-5a.5.5 0 0 1 0-1h5a.5.5 0 0 1 .5.5Z">
+            </path>
+          </svg>
+          <span>Store Logo</span>
+        </label>
+        <div class="dropzone" id="logo-dropzone">
+          <label for="logo" class="dropzone-button">Choose File</label>
+          <span class="dropzone-text">Or drag and drop</span>
+          <input type="file" id="logo" accept="image/*">
+          <div id="logo-preview-container"></div>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="banner" class="label-with-icon">
+          <svg class="label-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M22.5 4H1.5a.5.5 0 0 0-.5.5v15a.5.5 0 0 0 .5.5h21a.5.5 0 0 0 .5-.5V4.5a.5.5 0 0 0-.5-.5ZM15.21 18H3.27l4.12-6.18a.5.5 0 0 1 .82 0L11 16.1l2.3-3.07a.5.5 0 0 1 .8 0l3.9 5.2V6h-18v12h12.21ZM17 10.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Z">
+            </path>
+          </svg>
+          <span>Store Banner</span>
+        </label>
+        <div class="dropzone" id="banner-dropzone">
+          <label for="banner" class="dropzone-button">Choose File</label>
+          <span class="dropzone-text">Or drag and drop</span>
+          <input type="file" id="banner" accept="image/*">
+          <div id="banner-preview-container"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="shippingPolicy" class="label-with-icon">
+        <svg class="label-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M23.5 17a2.5 2.5 0 0 1-2.5 2.5h-18A2.5 2.5 0 0 1 .5 17V7a2.5 2.5 0 0 1 2.5-2.5h18A2.5 2.5 0 0 1 23.5 7v10ZM2.5 6a.5.5 0 0 0-.5.5v10a.5.5 0 0 0 .5.5h18a.5.5 0 0 0 .5-.5V7a.5.5 0 0 0-.5-.5h-18ZM21 14.5a.5.5 0 0 1-.5.5h-7a.5.5 0 0 1 0-1h7a.5.5 0 0 1 .5.5Zm-10-2a.5.5 0 0 1-.5.5h-5a.5.5 0 0 1 0-1h5a.5.5 0 0 1 .5.5Z">
+          </path>
+        </svg>
+        <span>Shipping Policy</span>
+      </label>
+      <textarea id="shippingPolicy" data-bind="shippingPolicy" data-bind-mode="two-way" rows="3"
+        placeholder="Describe your shipping methods, costs, and delivery times..."></textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="returnPolicy" class="label-with-icon">
+        <svg class="label-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M11.25 3.75a.75.75 0 0 1 .75-.75h9a.75.75 0 0 1 .75.75v15a.75.75 0 0 1-.75.75h-9a.75.75 0 0 1-.75-.75V3.75Zm1.5.75v13.5h7.5V4.5h-7.5Z">
+          </path>
+          <path d="M8.25 4.5a.75.75 0 0 0-1.5 0v15a.75.75 0 0 0 1.5 0v-15Z"></path>
+          <path d="M4.5 5.25a.75.75 0 0 1 .75-.75h.75a.75.75 0 0 1 0 1.5H5.25a.75.75 0 0 1-.75-.75Z"></path>
+        </svg>
+        <span>Return Policy</span>
+      </label>
+      <textarea id="returnPolicy" data-bind="returnPolicy" data-bind-mode="two-way" rows="3"
+        placeholder="Explain your policy on returns, exchanges, and refunds..."></textarea>
+    </div>
+
+    <div class="form-feedback success-message" data-bind="successMessage"></div>
+
+    <button type="button" data-command="setUp" data-event="click" class="submit-button">
+      <span class="button-text">Set Up My Store</span>
+    </button>
+  </form>
+</div>

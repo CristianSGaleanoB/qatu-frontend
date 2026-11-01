@@ -1,0 +1,47 @@
+
+.progress-indicator {
+    width: 100%;
+    background-color: #E5E7EB; 
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    height: 28px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.progress-indicator__bar {
+    height: 100%;
+    width: 0%; 
+    background-color: #10B981; 
+    transition: width 0.4s ease-in-out, background-color 0.4s ease;
+}
+
+.progress-indicator__text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+
+.progress-indicator.success .progress-indicator__bar {
+    background-color: #10B981; 
+}
+
+.progress-indicator.success .progress-indicator__text::before {
+    content: "✓ ";
+    font-weight: bold;
+}
+
+/* Error State */
+.progress-indicator.error .progress-indicator__bar {
+    background-color: #991B1B; 
+}
+
+.progress-indicator.error .progress-indicator__text {
+    color: #ffffff;
+}

@@ -1,0 +1,249 @@
+/* styles/NewUserProfileView.css */
+
+/* General Setup */
+:root {
+    --primary-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    --background-color: #f8f9fa;
+    --card-background: var(--background-white);
+    --text-color: var(--primary-text);
+    --subtle-text-color: #6c757d;
+    --border-color: var(--border-light);
+    --shadow: 0 4px 6px var(--shadow-light);
+    --shadow-lg: 0 8px 16px var(--shadow-light);
+    --border-radius: 12px;
+    --spacing-unit: 1.5rem;
+    --primary-color: var(--primary-accent);
+    --primary-color-hover: #a2c600; /* A darker shade of the primary accent */
+}
+
+body {
+    font-family: var(--primary-font);
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.profile-page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-unit);
+}
+
+/* Hero Section */
+.profile-hero {
+    background: var(--card-background);
+    border-radius: var(--border-radius);
+    padding: calc(var(--spacing-unit) * 2);
+    margin-bottom: var(--spacing-unit);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.profile-hero .avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid var(--border-color);
+    margin-bottom: var(--spacing-unit);
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.profile-hero .avatar:hover {
+    transform: scale(1.05);
+}
+
+.profile-hero .user-name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.profile-hero .user-role {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    background-color: var(--secondary-accent);
+    margin-top: 0.5rem;
+    display: inline-block;
+}
+
+.profile-hero .edit-profile-btn {
+    margin-top: var(--spacing-unit);
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--primary-text);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.profile-hero .edit-profile-btn:hover {
+    background-color: var(--primary-color-hover);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Profile Content Grid */
+.profile-content-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-unit);
+}
+
+@media (min-width: 992px) {
+    .profile-content-grid {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: start;
+    }
+}
+
+/* Info Cards */
+.info-card {
+    background: var(--card-background);
+    border-radius: var(--border-radius);
+    padding: calc(var(--spacing-unit) * 1.5);
+    box-shadow: var(--shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.info-card:hover{
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.info-card .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-unit);
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.info-card .card-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.info-card .info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+.info-card .info-item:last-child {
+    margin-bottom: 0;
+}
+.info-card .info-item .icon {
+    margin-right: 1rem;
+    width: 24px;
+    height: 24px;
+    color: var(--subtle-text-color);
+}
+.info-card .info-item .label {
+    font-weight: 500;
+    color: #495057;
+    margin-right: 0.5rem;
+}
+
+.info-card .info-item .value {
+    color: var(--text-color);
+}
+.info-card .info-item .empty-state {
+    font-style: italic;
+    color: var(--subtle-text-color);
+}
+.info-card .info-item .add-btn {
+    margin-left: auto;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+    color: var(--primary-color);
+    background-color: transparent;
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.info-card .info-item .add-btn:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+
+/* Skeleton Loading */
+.skeleton {
+    animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: .5;
+    }
+}
+
+.skeleton-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #e0e0e0;
+}
+
+.skeleton-text {
+    height: 20px;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+}
+.skeleton-title {
+    height: 30px;
+    width: 40%;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    margin: 0 auto;
+}
+
+.skeleton-button {
+    height: 48px;
+    width: 150px;
+    background-color: #e0e0e0;
+    border-radius: 8px;
+    margin-top: var(--spacing-unit);
+}
+
+.skeleton-card {
+    background: var(--card-background);
+    border-radius: var(--border-radius);
+    padding: calc(var(--spacing-unit) * 1.5);
+    box-shadow: var(--shadow);
+}
+.skeleton-card .skeleton-text {
+    margin-bottom: 1rem;
+}
+
+/* My Products Section */
+.user-products-section {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #eee;
+}
+
+.user-products-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
