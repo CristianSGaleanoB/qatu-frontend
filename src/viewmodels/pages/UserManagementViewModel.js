@@ -1,5 +1,7 @@
 import { ViewModel } from '../../core/ViewModel.js';
 import { getCurrentUser } from '../../services/api/AuthService.js';
+import { API_BASE_URL } from '../../services/api/apiClient.js';
+import { fetchApi } from '../../services/api/apiTelemetry.js';
 import { getCurrentUserToken } from '../../services/auth/TokenService.js';
 
 /**
@@ -25,7 +27,7 @@ export class UserManagementViewModel extends ViewModel {
             }
         };
 
-        this.API_BASE_URL = 'http://localhost:3000/api';
+        this.API_BASE_URL = API_BASE_URL;
         this.ITEMS_PER_PAGE = 20;
     }
 
@@ -56,7 +58,7 @@ export class UserManagementViewModel extends ViewModel {
                 headers['Content-Type'] = 'application/json';
             }
 
-            const response = await fetch(`${this.API_BASE_URL}${endpoint}`, {
+            const response = await fetchApi(`${this.API_BASE_URL}${endpoint}`, {
                 ...options,
                 headers
             });

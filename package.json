@@ -29,6 +29,11 @@
     "vite": "^7.1.10"
   },
   "dependencies": {
+    "@opentelemetry/api": "1.9.1",
+    "@opentelemetry/core": "2.12.1",
+    "@opentelemetry/otlp-transformer": "0.223.2",
+    "@opentelemetry/resources": "2.12.1",
+    "@opentelemetry/sdk-trace": "2.12.1",
     "firebase": "^12.4.0",
     "mqtt": "^5.14.1"
   }
