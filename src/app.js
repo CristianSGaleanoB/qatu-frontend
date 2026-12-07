@@ -5,6 +5,7 @@ import { View } from './core/View.js';
 import { ViewModel } from './core/ViewModel.js';
 
 import './services/api/AuthService.js';
+import { initializeApiTracing } from './services/api/apiTelemetry.js';
 
 import { HomeView } from './views/pages/Home/HomeView.js';
 import { PublishProductView } from './views/pages/PublishProduct/PublishProductView.js';
@@ -22,6 +23,8 @@ import { ChatView } from './views/pages/Chat/ChatView.js';
 import { ChristmasView } from './views/pages/Christmas/ChristmasView.js';
 
 import { HeaderView } from './views/components/HeaderView/HeaderView.js';
+
+void initializeApiTracing();
 
 // --- Placeholder Pages for Routing ---
 

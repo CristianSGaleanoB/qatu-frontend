@@ -1,4 +1,5 @@
 import { getCurrentUserToken } from '../../services/auth/TokenService.js';
+import { fetchApi } from './apiTelemetry.js';
 
 export const API_BASE_URL = '/api';
 
@@ -74,7 +75,7 @@ class ApiClient {
       },
     };
 
-    const response = await fetch(`${this.baseURL}${endpoint}`, config);
+    const response = await fetchApi(`${this.baseURL}${endpoint}`, config);
 
     if (!response.ok) {
       const errorData = await response.json();
@@ -130,7 +131,7 @@ class ApiClient {
       body: formData,
     };
 
-    const response = await fetch(`${this.baseURL}${endpoint}`, config);
+    const response = await fetchApi(`${this.baseURL}${endpoint}`, config);
 
     if (!response.ok) {
       const errorData = await response.json();
@@ -165,7 +166,7 @@ class ApiClient {
       body: formData,
     };
 
-    const response = await fetch(`${this.baseURL}${endpoint}`, config);
+    const response = await fetchApi(`${this.baseURL}${endpoint}`, config);
 
     if (!response.ok) {
       const errorData = await response.json();
