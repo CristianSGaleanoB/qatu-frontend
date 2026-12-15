@@ -23,6 +23,8 @@ import { ChatView } from './views/pages/Chat/ChatView.js';
 import { ChristmasView } from './views/pages/Christmas/ChristmasView.js';
 
 import { HeaderView } from './views/components/HeaderView/HeaderView.js';
+import './views/components/ChristmasMode/ChristmasMode.css';
+import { ChristmasMode } from './views/components/ChristmasMode/ChristmasMode.js';
 
 void initializeApiTracing();
 
@@ -59,6 +61,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     const header = new HeaderView();
     await header.render(headerContainer);
     header.initialize();
+
+    new ChristmasMode().mount();
 
     router.register('/', HomeView);
     router.register('/publish-product', PublishProductView);

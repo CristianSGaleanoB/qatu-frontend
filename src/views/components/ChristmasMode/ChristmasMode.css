@@ -1,0 +1,107 @@
+.christmas-toggle {
+    position: fixed;
+    left: 24px;
+    bottom: 24px;
+    z-index: 1002;
+    padding: 12px 20px;
+    border: 2px solid #ffffff;
+    border-radius: 999px;
+    background-color: #b71c1c;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.christmas-toggle:hover {
+    background-color: #8e1515;
+}
+
+.christmas-toggle:focus-visible {
+    outline: 3px solid #1b5e20;
+    outline-offset: 2px;
+}
+
+.christmas-mode .christmas-toggle {
+    background-color: #1b5e20;
+}
+
+.christmas-mode .main-header {
+    background-color: #b71c1c;
+    border-bottom: 4px dashed #ffffff;
+}
+
+.christmas-mode .main-header .nav-link {
+    color: #ffffff;
+}
+
+/* The scene is decoration: it never blocks a click on the store. */
+.christmas-scene {
+    position: fixed;
+    inset: 0;
+    z-index: 1001;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.christmas-snow span {
+    position: absolute;
+    top: -40px;
+    color: #90caf9;
+    animation: christmas-fall linear infinite;
+}
+
+.christmas-grinch {
+    position: absolute;
+    right: 24px;
+    bottom: 0;
+    width: 200px;
+    animation: christmas-peek 0.9s ease-out both;
+}
+
+.christmas-grinch svg {
+    display: block;
+    width: 100%;
+}
+
+.christmas-grinch__speech {
+    margin: 0 0 8px;
+    padding: 10px 14px;
+    border: 2px solid #1b5e20;
+    border-radius: 14px;
+    background-color: #ffffff;
+    color: #1b5e20;
+    font-weight: 600;
+    text-align: center;
+}
+
+@keyframes christmas-fall {
+    to {
+        transform: translate(40px, calc(100vh + 80px)) rotate(360deg);
+    }
+}
+
+@keyframes christmas-peek {
+    from {
+        transform: translateY(100%);
+    }
+}
+
+@media (max-width: 768px) {
+    .christmas-grinch {
+        right: 8px;
+        width: 120px;
+        font-size: 0.75rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .christmas-grinch {
+        animation: none;
+    }
+
+    .christmas-snow {
+        display: none;
+    }
+}
