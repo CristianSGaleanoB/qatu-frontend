@@ -140,6 +140,9 @@ plan:infrastructure:
     variables: false
   variables:
     FRONTEND_IMAGE_TAG: $CI_COMMIT_SHORT_SHA
+    # Cluster of the final demo: its runner and its own Terraform state.
+    CLUSTER_RUNNER_TAG: microk8s-cristian
+    TF_STATE_NAME: microk8s-cristian
   trigger:
     project: jala-university1/cohort-3/ES.CSSA-366.GA.T2.26.M3/SB/falco/infrastructure
     branch: main

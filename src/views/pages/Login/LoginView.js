@@ -6,7 +6,7 @@ import template from './LoginView.html?raw';
 
 export class LoginView extends View {
   constructor() {
-    super();
+    super(new LoginViewModel());
   }
 
   getTemplate() {

@@ -42,18 +42,12 @@
 <!-- Main Content -->
 <main id="home-container" class="main-content">
     <div class="container">
+        <!-- How to buy -->
+        <section id="how-to-buy"></section>
+
         <!-- Category Pills -->
         <div class="categories-section">
-            <div class="categories-scroll">
-                <button class="category-pill active">Todos</button>
-                <button class="category-pill">Electrónica</button>
-                <button class="category-pill">Ropa</button>
-                <button class="category-pill">Hogar</button>
-                <button class="category-pill">Deportes</button>
-                <button class="category-pill">Libros</button>
-                <button class="category-pill">Juegos</button>
-                <button class="category-pill">Más</button>
-            </div>
+            <div id="category-filters" class="categories-scroll"></div>
         </div>
 
         <!-- Section Header -->
@@ -84,7 +78,7 @@
                     No se encontraron productos que coincidan con tu búsqueda.
                     Intenta con otros términos o categorías.
                 </p>
-                <button class="btn btn--primary">Limpiar filtros</button>
+                <button type="button" id="clear-filters" class="btn btn--primary">Limpiar filtros</button>
             </div>
         </div>
 

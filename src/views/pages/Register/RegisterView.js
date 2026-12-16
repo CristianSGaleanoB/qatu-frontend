@@ -6,7 +6,7 @@ import template from './RegisterView.html?raw';
 
 export class RegisterView extends View {
   constructor() {
-    super();
+    super(new RegisterViewModel());
   }
 
   getTemplate() {

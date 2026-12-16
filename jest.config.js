@@ -5,6 +5,9 @@ export default {
   testMatch: ['<rootDir>/tests/**/*.test.js'], // Define dónde buscar tus tests
   moduleFileExtensions: ['js', 'json', 'node'],
   moduleNameMapper: {
+    // Vite loads these; Node cannot import them.
+    '\\.css$': '<rootDir>/tests/stubs/asset.js',
+    '\\.html$': '<rootDir>/tests/stubs/asset.js',
     // Puedes añadir alias si los usas en tu proyecto Vite, por ejemplo:
     // '^@/(.*)$': '<rootDir>/src/$1',
   },

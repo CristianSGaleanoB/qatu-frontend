@@ -70,10 +70,11 @@ export class ProductService {
   /**
    * Searches for products.
    * @param {string} query
+   * @param {object} options - Extra query params, such as sort
    */
-  async searchProducts(query) {
+  async searchProducts(query, options = {}) {
     try {
-      const params = new URLSearchParams({ q: query });
+      const params = new URLSearchParams({ q: query, ...options });
       const endpoint = `/products/search?${params}`;
       return await apiClient.get(endpoint);
     } catch (error) {

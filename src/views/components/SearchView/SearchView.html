@@ -108,25 +108,14 @@
     <!-- Quick Filters -->
     <div class="search-filters">
         <div class="filters-scroll">
-            <button class="filter-chip active" data-filter="all">
-                <span>Todos</span>
+            <button type="button" class="filter-chip active" data-sort="created_at:desc">
+                <span>Más recientes</span>
             </button>
-            <button class="filter-chip" data-filter="new">
-                <span>Nuevos</span>
-                <span class="filter-badge">24</span>
-            </button>
-            <button class="filter-chip" data-filter="nearby">
-                <span>Cerca de mí</span>
-            </button>
-            <button class="filter-chip" data-filter="price-low">
+            <button type="button" class="filter-chip" data-sort="price:asc">
                 <span>Precio: Bajo a Alto</span>
             </button>
-            <button class="filter-chip" data-filter="price-high">
+            <button type="button" class="filter-chip" data-sort="price:desc">
                 <span>Precio: Alto a Bajo</span>
-            </button>
-            <button class="filter-chip" data-filter="verified">
-                <span>Vendedores Verificados</span>
-                <span class="filter-badge premium">✓</span>
             </button>
         </div>
     </div>

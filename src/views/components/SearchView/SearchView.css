@@ -501,7 +501,8 @@
         background-color: var(--color-neutral-700);
     }
 
-    .filter-chip {
+    .filter-chip:not(.active) {
+        color: var(--color-neutral-100);
         background-color: var(--color-neutral-800);
         border-color: var(--color-neutral-600);
     }
