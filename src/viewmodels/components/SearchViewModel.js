@@ -1,15 +1,27 @@
 import { ViewModel } from '../../core/ViewModel.js';
 
+export const DEFAULT_SORT = 'created_at:desc';
+
 export class SearchViewModel extends ViewModel {
     constructor() {
         super();
         this.state.query = '';
-        this.debouncedSearch = this.debounce(() => this.notify('search', this.getState('query')), 500);
+        this.state.sort = DEFAULT_SORT;
+        this.debouncedSearch = this.debounce(() => this.submit(), 500);
     }
 
     setQuery(query) {
         this.setState('query', query.trim());
         this.debouncedSearch();
+    }
+
+    submit() {
+        this.notify('search', this.getState('query'));
+    }
+
+    reset() {
+        this.setState('query', '');
+        this.setState('sort', DEFAULT_SORT);
     }
 
     debounce(func, delay) {
