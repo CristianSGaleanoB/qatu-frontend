@@ -1,8 +1,10 @@
 import './HomeView.css';
+import '../../components/HowToBuy/HowToBuy.css';
 import { View } from '../../../core/View.js';
 import { HomeViewModel } from '../../../viewmodels/pages/HomeViewModel.js';
 import { SearchView } from '../../components/SearchView/SearchView.js';
 import { ProductCard } from '../../components/ProductCard/ProductCard.js';
+import { HowToBuy } from '../../components/HowToBuy/HowToBuy.js';
 
 import template from './HomeView.html?raw';
 import { ProductService } from '../../../services/api/ProductService.js';
@@ -22,6 +24,8 @@ export class HomeView extends View {
         this.searchView = new SearchView(this.viewModel.searchViewModel);
         const searchContainer = container.querySelector('#search-view-container');
         this.searchView.render(searchContainer);
+
+        new HowToBuy().mount(container.querySelector('#how-to-buy'));
 
         this.bindUI(container);
         this.subscribeToStateChanges();
